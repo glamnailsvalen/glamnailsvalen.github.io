@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glam Nails Valen · Manicurista & Nail Art en Armenia, Quindío</title>
+<meta name="description" content="Glam Nails Valen – Valentina, manicurista especialista en nail art en Armenia, Quindío. Acrílicas, soft gel, rubber gel, polygel, press on y semipermanente. Agenda tu cita por WhatsApp 317 019 9789.">
+<meta property="og:title" content="Glam Nails Valen · Luxury Nail Studio">
+<meta property="og:description" content="Uñas de alta gama, nail art y atención personalizada. Agenda tu cita.">
+<meta name="theme-color" content="#8f74c7">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://glamnailsvalen.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💅</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Italiana&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;600;800&family=Syne:wght@600;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--bg2:#faf5f3;--ink:#2b2024;--muted:#7a6a70;--accent:#c48b7c;--accent2:#e8c3b5;--card:#fff;--line:rgba(0,0,0,.08);--hf:'Playfair Display',serif;--bf:'Montserrat',sans-serif;--radius:22px;--btnInk:#fff;--shadow:0 20px 50px -20px rgba(120,60,60,.35);--metal:linear-gradient(135deg,#d9a796,#f6dcd2 40%,#b97a6b 70%,#f3d2c7)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--bf);background:var(--bg);color:var(--ink);line-height:1.65;overflow-x:hidden;transition:background .5s,color .5s;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--hf);font-weight:500;line-height:1.08}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.7rem;letter-spacing:.36em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.script{font-family:'Pinyon Script',cursive;font-weight:400;color:var(--accent);font-size:1.25em;line-height:.8}
+.metal{background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;border-radius:999px;background:var(--metal);background-size:200% 200%;color:var(--btnInk);font-weight:600;font-size:.86rem;letter-spacing:.1em;text-transform:uppercase;border:none;cursor:pointer;box-shadow:var(--shadow);transition:transform .3s,background-position .6s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px);background-position:100% 0}
+.btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.5s infinite}
+@keyframes shine{60%,100%{left:130%}}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);box-shadow:none}
+.btn.ghost::after{display:none}
+.btn svg{width:18px;height:18px}
+
+/* LOADER */
+#loader{position:fixed;inset:0;z-index:2000;background:#2d2540;display:grid;place-items:center;transition:opacity .8s,visibility .8s}
+#loader.out{opacity:0;visibility:hidden}
+#loader .mono{font-family:'Bodoni Moda',serif;font-size:4.5rem;letter-spacing:.1em;background:linear-gradient(135deg,#bfaeea,#f3eefc 40%,#8f74c7 70%,#e6dcfa);-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center;animation:fadeUp 1.2s ease}
+#loader small{display:block;font:500 .6rem 'Montserrat';letter-spacing:.6em;color:#cdbcf0;margin-top:10px;text-transform:uppercase}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px);letter-spacing:.4em}}
+
+/* SELECTOR */
+.switcher{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:999;background:rgba(20,14,18,.92);backdrop-filter:blur(14px);border-radius:999px;padding:7px;display:flex;gap:4px;box-shadow:0 15px 40px rgba(0,0,0,.35);max-width:calc(100% - 24px);overflow-x:auto;scrollbar-width:none}
+.switcher::-webkit-scrollbar{display:none}
+.switcher button{border:none;background:transparent;color:#f3e6e9;font:600 .72rem 'Montserrat',sans-serif;padding:10px 14px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.switcher button.on{background:linear-gradient(135deg,#f6d1c8,#d79a8c);color:#2b1b20}
+.tag{position:fixed;top:84px;left:50%;transform:translateX(-50%);z-index:998;background:rgba(20,14,18,.88);color:#fff;font:600 .66rem 'Montserrat';letter-spacing:.22em;text-transform:uppercase;padding:9px 18px;border-radius:99px;pointer-events:none;opacity:0;transition:opacity .4s;white-space:nowrap}
+.tag.show{opacity:1}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mk{width:44px;height:44px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center;font-family:'Bodoni Moda',serif;font-size:1rem;color:var(--accent);letter-spacing:.05em}
+.logo b{font-family:var(--hf);font-weight:500;font-size:1.25rem;display:block;line-height:1}
+.logo small{display:block;font-size:.52rem;letter-spacing:.5em;text-transform:uppercase;color:var(--accent);margin-top:4px}
+.links{display:flex;gap:30px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1px;background:var(--accent);transition:width .3s}
+.links a:hover::after{width:100%}
+.navbtn{padding:11px 22px;font-size:.7rem}
+@media(max-width:860px){.links{display:none}.navbtn{padding:10px 16px}}
+
+/* HERO */
+.hero{position:relative;min-height:94vh;display:flex;align-items:center;overflow:hidden;padding:60px 0 100px}
+#sparkle{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.9rem,7vw,5.8rem);margin:20px 0 24px}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero p.lead{font-size:1.04rem;color:var(--muted);max-width:480px;margin-bottom:36px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.perks{display:flex;gap:26px;margin-top:46px;flex-wrap:wrap}
+.perks div{display:flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.perks i{width:34px;height:34px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center;font-style:normal;color:var(--accent);font-size:.9rem}
+.hand{position:relative;height:560px}
+.arch{position:absolute;inset:0 30px;border-radius:300px 300px 26px 26px;background:linear-gradient(160deg,var(--accent2),var(--accent));box-shadow:var(--shadow);overflow:hidden}
+.arch::before{content:"";position:absolute;inset:14px;border-radius:290px 290px 18px 18px;border:1px solid rgba(255,255,255,.55)}
+.arch::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.55),transparent 45%)}
+.nails{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:14px;padding-bottom:80px;z-index:2}
+.nail{width:60px;height:150px;border-radius:40px 40px 18px 18px;box-shadow:inset -8px -10px 20px rgba(0,0,0,.18),inset 6px 8px 14px rgba(255,255,255,.6),0 18px 30px rgba(0,0,0,.28);position:relative;overflow:hidden;animation:float 5s ease-in-out infinite}
+.nail:nth-child(2){height:182px;animation-delay:.4s}.nail:nth-child(3){height:198px;animation-delay:.8s}.nail:nth-child(4){height:172px;animation-delay:1.2s}.nail:nth-child(5){height:122px;animation-delay:1.6s}
+.nail::after{content:"";position:absolute;top:12px;left:11px;width:13px;height:62px;border-radius:10px;background:rgba(255,255,255,.6);filter:blur(2px)}
+.nail::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);animation:gloss 4s infinite}
+@keyframes gloss{50%,100%{transform:translateX(120%)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+.ig-badge{position:absolute;right:-6px;top:50px;background:var(--card);padding:14px 18px;border-radius:18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;font-size:.8rem;z-index:3;border:1px solid var(--line)}
+.ig-badge .av{width:44px;height:44px;border-radius:50%;background:conic-gradient(#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75);padding:2px}
+.ig-badge .av i{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--card);font-style:normal;font-family:'Bodoni Moda',serif;font-size:.85rem;color:var(--accent)}
+.tt-badge{position:absolute;left:-6px;bottom:50px;background:#111;color:#fff;padding:14px 18px;border-radius:18px;box-shadow:var(--shadow);font-size:.78rem;z-index:3;display:flex;gap:10px;align-items:center}
+.tt-badge svg{width:22px;height:22px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hand{height:420px}.nail{width:48px}.arch{inset:0 10px}.ig-badge{right:0}.tt-badge{left:0}}
+
+/* MARQUEE */
+.marquee{background:var(--ink);color:var(--bg);overflow:hidden;padding:18px 0;white-space:nowrap}
+.marquee div{display:inline-block;animation:mq 30s linear infinite;font-family:var(--hf);font-size:1.25rem;letter-spacing:.06em}
+.marquee span{margin:0 26px;color:var(--accent)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:110px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 60px}
+.sec-head h2{font-size:clamp(2.2rem,4.6vw,3.5rem);margin:16px 0 14px}
+.sec-head p{color:var(--muted)}
+.alt{background:var(--bg2)}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;position:relative;overflow:hidden;transition:transform .4s,box-shadow .4s}
+.svc::before{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--metal);transition:width .5s}
+.svc:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.svc:hover::before{width:100%}
+.svc .num{position:absolute;right:24px;top:18px;font-family:var(--hf);font-size:2.6rem;color:var(--line);color:color-mix(in srgb,var(--accent) 22%,transparent)}
+.svc .ic{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 14%,transparent);font-size:1.4rem;margin-bottom:20px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent)}
+.svc h3{font-size:1.4rem;margin-bottom:10px}
+.svc p{font-size:.88rem;color:var(--muted);margin-bottom:22px}
+.svc .row{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase}
+.svc .row b{color:var(--accent);font-weight:600}
+.svc button{background:none;border:none;color:var(--ink);font:600 .72rem var(--bf);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.svc button:hover{color:var(--accent)}
+
+/* COLLECTION */
+.collection{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:800px){.collection{grid-template-columns:repeat(2,1fr)}}
+.sw{border-radius:var(--radius);aspect-ratio:3/4;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;color:#fff;box-shadow:var(--shadow);transition:transform .45s}
+.sw:nth-child(even){transform:translateY(28px)}
+.sw:hover{transform:scale(1.03)}
+.sw:nth-child(even):hover{transform:translateY(28px) scale(1.03)}
+.sw span{position:relative;z-index:2;font-family:var(--hf);font-size:1.15rem;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.sw small{position:relative;z-index:2;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;opacity:.9}
+.sw::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.5));z-index:1}
+.chrome{background:linear-gradient(135deg,#f5f5f5,#b8b8c8 30%,#fff 45%,#9ea0b4 60%,#e9e9f1 80%,#a7a9bb)}
+.french{background:radial-gradient(ellipse at 50% -20%,#fff 28%,transparent 29%),linear-gradient(#f4d6cf,#f1c6bd)}
+.glitter{background:radial-gradient(circle,#fff 1px,transparent 1.5px) 0 0/9px 9px,radial-gradient(circle,#ffd6e7 1px,transparent 1.5px) 4px 4px/11px 11px,linear-gradient(135deg,#e07aa2,#9b3d6a)}
+.aura{background:radial-gradient(circle at 50% 55%,#ffe27a 0,#ff8fb1 35%,#a78bfa 75%)}
+.cat{background:linear-gradient(110deg,#1c0f1c 30%,#7a4a9c 45%,#e8c6ff 50%,#7a4a9c 55%,#1c0f1c 70%)}
+.nude{background:linear-gradient(160deg,#ecd3c3,#c9a08b)}
+.red{background:linear-gradient(150deg,#b3122e,#5c0716)}
+.marble{background:linear-gradient(125deg,transparent 40%,rgba(160,160,170,.5) 42%,transparent 45%),linear-gradient(60deg,transparent 60%,rgba(150,150,160,.4) 61%,transparent 64%),#f2f0ee}
+
+/* VIDEOS */
+.social{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+@media(max-width:900px){.social{grid-template-columns:1fr}}
+.tt-box{background:var(--card);border-radius:var(--radius);padding:18px;border:1px solid var(--line);box-shadow:var(--shadow);min-height:440px}
+.tt-box blockquote{margin:0 auto!important}
+.side-cards{display:grid;gap:16px}
+.scard{border-radius:var(--radius);padding:24px 26px;color:#fff;display:flex;gap:18px;align-items:center;transition:transform .3s;box-shadow:var(--shadow)}
+.scard:hover{transform:translateX(6px)}
+.scard svg{width:36px;height:36px;flex:none}
+.scard b{display:block;font-size:1.02rem}
+.scard small{opacity:.85;font-size:.8rem}
+.s-ig{background:linear-gradient(120deg,#f58529,#dd2a7b,#8134af,#515bd4)}
+.s-tt{background:linear-gradient(120deg,#111,#2b2b2b);border-left:5px solid #25f4ee;box-shadow:inset -5px 0 0 #fe2c55,var(--shadow)}
+.s-fb{background:linear-gradient(120deg,#1877f2,#0b4fb3)}
+.s-wa{background:linear-gradient(120deg,#25d366,#128c7e)}
+
+/* IG STRIP */
+.igstrip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}
+@media(max-width:700px){.igstrip{grid-template-columns:repeat(3,1fr)}}
+.igstrip a{aspect-ratio:1;border-radius:12px;position:relative;overflow:hidden}
+.igstrip a::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='white'%3E%3Cpath d='M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2z'/%3E%3C/svg%3E") center/30% no-repeat;opacity:0;transition:opacity .3s}
+.igstrip a:hover::after{opacity:1}
+
+/* RAILS (galería y videos reales) */
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px max(22px,calc((100vw - 1180px)/2 + 22px)) 26px;scrollbar-width:thin;scrollbar-color:var(--accent) transparent}
+.rail::-webkit-scrollbar{height:6px}.rail::-webkit-scrollbar-thumb{background:var(--accent);border-radius:9px}
+.igtile{flex:0 0 330px;height:420px;border-radius:var(--radius);overflow:hidden;scroll-snap-align:center;box-shadow:var(--shadow);background:var(--card);position:relative;border:1px solid var(--line)}
+.igtile iframe{position:absolute;top:-56px;left:0;width:100%;height:560px;border:0}
+.vtile{flex:0 0 300px;height:534px;border-radius:var(--radius);overflow:hidden;scroll-snap-align:center;box-shadow:var(--shadow);background:#000;position:relative}
+.vtile iframe{width:100%;height:100%;border:0}
+.vtile.ig{background:var(--card)}
+.vtile.ig iframe{position:absolute;top:-56px;height:700px}
+.railmore{flex:0 0 240px;border-radius:var(--radius);background:var(--metal);color:var(--btnInk);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;scroll-snap-align:center;box-shadow:var(--shadow)}
+.railmore svg{width:42px;height:42px}
+@media(max-width:600px){.igtile{flex-basis:84vw;height:calc(84vw * 1.28)}.igtile iframe{height:calc(84vw * 1.28 + 140px)}}
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+@media(max-width:880px){.about{grid-template-columns:1fr}}
+.about-card{border-radius:300px 300px var(--radius) var(--radius);background:linear-gradient(170deg,var(--accent2),var(--card) 70%);padding:80px 34px 40px;text-align:center;box-shadow:var(--shadow);border:1px solid var(--line)}
+.about-card small{display:block;letter-spacing:.3em;text-transform:uppercase;font-size:.62rem;color:var(--muted);margin:14px 0 34px}
+.astats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.astats b{font-family:var(--hf);font-size:2rem;display:block}
+.astats span{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.map{width:100%;height:220px;border:0;border-radius:var(--radius);margin-top:22px;filter:saturate(.85)}
+.perks i{font-size:.72rem;font-weight:700}
+
+.heroimg{position:absolute;inset:16px 46px 16px 46px;border-radius:280px 280px 18px 18px;overflow:hidden;z-index:2;background:#fff}
+.heroimg iframe{position:absolute;left:50%;top:-56px;transform:translateX(-50%);width:max(100%,420px);height:calc(100% + 260px);border:0}
+@media(max-width:900px){.heroimg{inset:14px 24px}}
+.fbbox{display:flex;justify-content:center}
+.fbbox iframe{width:500px;max-width:100%;height:640px;border:0;border-radius:var(--radius);box-shadow:var(--shadow);background:#fff}
+/* EXPERIENCE */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px;text-align:center}
+.why div b{font-family:var(--hf);font-size:3.2rem;display:block;line-height:1}
+.why h3{font-size:1.25rem;margin:12px 0 8px}
+.why p{font-size:.88rem;color:var(--muted)}
+
+/* GIFT + FAQ */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+@media(max-width:900px){.duo{grid-template-columns:1fr}}
+.gift{border-radius:var(--radius);padding:44px 38px;background:linear-gradient(135deg,#1a1214,#3a2629);color:#f6e7e2;position:relative;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1.6/1;display:flex;flex-direction:column;justify-content:space-between}
+.gift::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;border:1px solid rgba(246,220,210,.3)}
+.gift::after{content:"";position:absolute;right:-20px;top:-20px;width:160px;height:160px;border-radius:50%;border:1px solid rgba(246,220,210,.2)}
+.gift h3{font-size:2rem}
+.gift .script{color:#f3c9bc;font-size:2.4rem}
+.gift small{letter-spacing:.3em;text-transform:uppercase;font-size:.62rem;opacity:.8}
+.gift-text{margin:22px 0}
+.gift-text p{color:var(--muted);margin:10px 0 20px}
+.faq details{border-bottom:1px solid var(--line);padding:20px 0}
+.faq summary{cursor:pointer;font-family:var(--hf);font-size:1.15rem;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.5rem;line-height:1;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--muted);font-size:.9rem;margin-top:10px}
+
+/* BOOKING */
+.book{display:grid;grid-template-columns:1fr 1fr;gap:44px;background:var(--card);border-radius:calc(var(--radius) + 8px);padding:54px;box-shadow:var(--shadow);border:1px solid var(--line)}
+@media(max-width:850px){.book{grid-template-columns:1fr;padding:32px 22px}}
+.book h2{font-size:clamp(2rem,4vw,3rem);margin:14px 0}
+.book p{color:var(--muted)}
+form{display:grid;gap:14px}
+label{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600}
+input,select,textarea{width:100%;padding:15px 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);font:400 .95rem var(--bf);color:var(--ink);margin-top:6px;outline:none;transition:border .3s}
+input:focus,select:focus,textarea:focus{border-color:var(--accent)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hours{margin-top:26px;display:grid;gap:10px;font-size:.88rem}
+.hours div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
+
+footer{padding:70px 0 60px;text-align:center;background:var(--ink);color:var(--bg)}
+footer .big{font-family:var(--hf);font-size:clamp(2.4rem,6vw,4rem)}
+footer .soc{display:flex;gap:14px;justify-content:center;margin:24px 0}
+footer .soc a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);transition:background .3s}
+footer .soc a:hover{background:var(--accent)}
+footer .soc svg{width:19px;height:19px}
+footer p{font-size:.76rem;opacity:.7;letter-spacing:.08em}
+
+.wa-float{position:fixed;right:18px;bottom:22px;z-index:900;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;animation:pulse 2.2s infinite}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ======= 6 TEMAS ======= */
+body.t1{--bg:#fffaf8;--bg2:#fbefeb;--ink:#3a2629;--muted:#8a6f72;--accent:#b97a6b;--accent2:#f3d2c7;--card:#fff}
+body.t2{--bg:#0c0a0b;--bg2:#14110e;--ink:#f3ead8;--muted:#a99f8c;--accent:#d4af6a;--accent2:#3a2c16;--card:#191512;--line:rgba(212,175,106,.18);--hf:'Bodoni Moda',serif;--btnInk:#1a1410;--shadow:0 25px 60px -25px rgba(212,175,106,.35);--radius:6px;--metal:linear-gradient(135deg,#b8893d,#f5dc9c 40%,#a87b30 70%,#f0d48d)}
+body.t2 .btn.ghost{border-color:var(--accent);color:var(--accent)}
+body.t2 .arch{background:linear-gradient(180deg,#2a2015,#0c0a0b);border:1px solid var(--accent)}
+body.t2 .hero h1{text-transform:uppercase;letter-spacing:.03em}
+body.t2 .marquee,body.t2 footer{background:#000;color:#f3ead8}
+body.t2 .gift{background:linear-gradient(135deg,#1e1a14,#000);border:1px solid var(--accent)}
+body.t3{--bg:#f4eee7;--bg2:#ebe2d7;--ink:#1f1a17;--muted:#6f655c;--accent:#8a6b55;--accent2:#d9c4b0;--card:#fbf8f4;--hf:'Italiana',serif;--radius:0px;--shadow:0 25px 50px -30px rgba(60,40,20,.45);--metal:linear-gradient(135deg,#6f523f,#b08e73 50%,#6f523f)}
+body.t3 .hero h1{font-size:clamp(3.4rem,9vw,7.6rem)}
+body.t3 .btn{border-radius:0}
+body.t3 .arch{border-radius:999px 999px 0 0}
+body.t4{--bg:#fff0f7;--bg2:#ffe1ef;--ink:#3b0a2a;--muted:#8a4b70;--accent:#ff2e93;--accent2:#ffb3d9;--card:#fff;--hf:'Syne',sans-serif;--bf:'Poppins',sans-serif;--radius:28px;--shadow:0 20px 45px -15px rgba(255,46,147,.45);--metal:linear-gradient(135deg,#ff2e93,#ff7ac0 40%,#a855f7 75%,#ff2e93)}
+body.t4 h1,body.t4 h2{font-weight:800;text-transform:uppercase;letter-spacing:-.02em}
+body.t4 .hero h1 em{font-style:normal;background:var(--metal);-webkit-background-clip:text;background-clip:text;color:transparent}
+body.t4 .arch{background:radial-gradient(circle at 30% 30%,#fff,#ff9ccc 40%,#c084fc)}
+body.t5{--bg:#f8f6fd;--bg2:#efeafa;--ink:#2d2540;--muted:#736a88;--accent:#8f74c7;--accent2:#d9cdf3;--card:#fff;--hf:'Cormorant Garamond',serif;--radius:30px;--shadow:0 22px 50px -22px rgba(110,80,180,.35);--metal:linear-gradient(135deg,#8f74c7,#cdbcf0 45%,#7a5fb5 75%,#bfaeea)}
+body.t5 .hero h1{font-weight:400}
+body.t6{--bg:#fdfbf6;--bg2:#f5eee0;--ink:#2a2418;--muted:#857a63;--accent:#b8995a;--accent2:#efe1c0;--card:#fffdf8;--hf:'Cormorant Garamond',serif;--radius:16px;--shadow:0 22px 50px -24px rgba(150,120,60,.4);--metal:linear-gradient(135deg,#b8995a,#f3e3b8 40%,#a3843f 70%,#ead7a3)}
+body.t6 .hero .wrap{grid-template-columns:1fr;text-align:center}
+body.t6 .hero p.lead{margin-left:auto;margin-right:auto}
+body.t6 .hero .ctas,body.t6 .perks{justify-content:center}
+body.t6 .eyebrow::before{display:none}
+body.t6 .hand{height:320px;max-width:640px;margin:0 auto;width:100%}
+body.t6 .nails{padding-bottom:40px}
+body.t6 .ig-badge,body.t6 .tt-badge{display:none}
+body.t6 .hero h1{font-weight:400;letter-spacing:.05em}
+</style>
+</head>
+<body class="t5">
+<div id="loader"><div class="mono">G<span style="font-style:italic">&</span>V<small>Glam Nails Valen</small></div></div>
+<div id="app"></div>
+<a class="wa-float" id="waFloat" target="_blank" aria-label="Escríbenos"></a>
+
+<script>
+/* ===== DATOS DE LA CLIENTA ===== */
+const BIZ = {
+  nombre: "Glam Nails Valen",
+  instagram: "glamnailsvalen",
+  tiktok: "glam.nails.valen",
+  facebook: "https://www.facebook.com/people/Glam-Nails-Valen/61554438960835/",
+  whatsapp: "573170199789",
+  telefono: "317 019 9789",
+  email: "glamourdeunasvalen@gmail.com",
+  ciudad: "Armenia, Quindío",
+  direccion: "Calle 21A # 27A-45, Barrio San José, Armenia, Quindío"
+};
+/* Publicaciones reales de Instagram (@glamnailsvalen) */
+const IG_POSTS=["p/DgqDxP9KuVE","p/Dgk4dF3Kpg4","p/Dgdx5gtqWc2","p/DgbcdwYq98c","p/DgTojxBqEMq","p/Df8wkp0qOKn","p/Df03Fg8qGw0","p/Dfv905aKcue","p/DfsPI2jqyIb","p/DfoL7KFKEe_","p/DfkIPSwqtMG","p/DfbFF-7qbN2","p/DfWMuaZKLeh","p/DecaUKzFvcB","p/Dd-ZKoNqSbW","p/Dd2PzrEKRM7","p/DdpZPtOKkJa","p/DdKmBT-qcP8"];
+const IG_REELS=["reel/DgNyF0bKM_j","reel/Df3cREAq7GA","reel/DftOEHAKEaK","reel/DfQOvbGqCpf","reel/DfEWCE2KUJb","reel/DfBUkmgKxNg","reel/DdkXgSCqxFw"];
+/* Videos reales de TikTok (@glam.nails.valen) */
+const TT_VIDS=["7716628208505867528","7715879224330046738","7714896473539890439","7714521202827529480","7713359998478322951","7712565833297333510","7711940308686212370","7711551234758479111","7710122435277753608","7709330274555022600","7708953542865800456","7708252670322101512"];
+const IG="https://www.instagram.com/"+BIZ.instagram, TT="https://www.tiktok.com/@"+BIZ.tiktok;
+const contacto=msg=>"https://wa.me/"+BIZ.whatsapp+"?text="+encodeURIComponent(msg);
+
+const ICO={
+ ig:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 7a5 5 0 100 10 5 5 0 000-10zm0 8.2A3.2 3.2 0 1112 8.8a3.2 3.2 0 010 6.4zM17.3 5.5a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1z"/></svg>',
+ tt:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7a5 5 0 01-3.9-4.4V2h-3.4v13.4a2.9 2.9 0 11-2-2.7V9.2a6.3 6.3 0 105.4 6.2V8.6a8.3 8.3 0 004.9 1.6V6.8l-1-.1z"/></svg>',
+ fb:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 3 1.2 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6c1.8 1 3.7 1.5 5.7 1.5 6.6 0 11.9-5.3 11.9-11.9S18.6 0 12 0z"/></svg>'
+};
+
+const SVC=[
+ ["💅","Uñas acrílicas esculpidas","Extensiones resistentes con la forma y el largo que sueñas: almond, coffin, square o stiletto."],
+ ["✨","Soft Gel & Press On","Acabado impecable, liviano y natural, con una duración que te va a encantar."],
+ ["💜","Polygel & Rubber Gel","Nivela y fortalece tu uña natural para unas uñas sanas, bonitas y duraderas."],
+ ["💖","Semipermanente","Color impecable con brillo espejo, también sobre tus uñas naturales."],
+ ["🎨","Diseños personalizados","Nail art a mano: cartoon, Halloween, francesa, cromados, pedrería… recreamos el diseño que sueñas."],
+ ["🌸","Retoques","Mantenimiento cada 21 días a un mes para que tus uñas luzcan siempre recién hechas."]
+];
+const COL=[["chrome","Chrome Mirror","Tendencia"],["french","French Clásico","Atemporal"],["glitter","Glitter Glam","Para brillar"],["aura","Aura Nails","Viral"],["cat","Cat Eye","Magnético"],["nude","Nude Elegance","Sofisticado"],["red","Red Luxury","Icónico"],["marble","Marble","Minimalista"]];
+const FAQ=[
+ ["¿Cada cuánto debo hacer retoque?","Los retoques son de 21 días a un mes aproximadamente. No dejes pasar más tiempo para que tus uñas se mantengan sanas y hermosas."],
+ ["¿Dónde están ubicadas?","Estamos en la "+BIZ.direccion+". Atendemos con cita previa: escríbenos al WhatsApp "+BIZ.telefono+"."],
+ ["¿Necesito cita previa?","Sí. Trabajamos con cita para dedicarte el tiempo y la atención que mereces, sin esperas."],
+ ["¿Puedo llevar mi propio diseño?","¡Claro! Envíanos tu foto de referencia y la adaptamos a tu forma de uña y a tu estilo."],
+ ["¿Los productos dañan mi uña natural?","Usamos productos de alta calidad y técnicas de retiro cuidadosas para mantener tu uña natural sana."]
+];
+const THEMES=[
+ {n:"Lavender Spa",nails:[],h:"Un momento de <em>calma</em> y belleza",eb:"Nail & spa experience",sp:"#bfaeea"}
+];
+
+function render(i){
+  const t=THEMES[i];
+  document.body.className="t"+(i+1);
+  const reservar=contacto("Hola Valen 💅 quiero agendar una cita");
+  const fl=document.getElementById("waFloat");fl.href=reservar;fl.innerHTML=ICO.wa;
+  const mq=["Uñas acrílicas","Soft gel","Rubber gel","Polygel","Press on","Semipermanente","Nail art","Diseños personalizados"].map(x=>x+"<span>✦</span>").join("");
+  document.getElementById("app").innerHTML=`
+  <nav><div class="wrap">
+    <a href="#inicio" class="logo"><span class="mk">G·V</span><span><b>Glam Nails Valen</b><small>Luxury nail studio</small></span></a>
+    <div class="links"><a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a href="#videos">Videos</a><a href="#facebook">Facebook</a><a href="#sobre">Valentina</a><a href="#reservar">Ubicación</a></div>
+    <a class="btn navbtn" href="#reservar">Reservar</a>
+  </div></nav>
+
+  <header class="hero" id="inicio"><canvas id="sparkle"></canvas><div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">${t.eb}</span>
+      <h1>${t.h}</h1>
+      <p class="lead">Soy <b>Valentina</b>, manicurista especialista en nail art con más de 10 años de experiencia. En <b>${BIZ.nombre}</b> cada set es una pieza única: acrílicas, soft gel, polygel, semipermanente y diseños personalizados, con total higiene y bioseguridad en ${BIZ.ciudad}.</p>
+      <div class="ctas"><a class="btn" href="${reservar}" target="_blank">${ICO.wa} Reservar mi cita</a><a class="btn ghost" href="#galeria">Ver mis trabajos</a></div>
+      <div class="perks"><div><i>10+</i>Años de experiencia</div><div><i>✦</i>Diseños personalizados</div><div><i>✓</i>Higiene & bioseguridad</div></div>
+    </div>
+    <div class="hand reveal">
+      <div class="arch"></div>
+      <div class="heroimg"><iframe src="https://www.instagram.com/${IG_POSTS[1]}/embed/" scrolling="no" title="Trabajo destacado"></iframe></div>
+      <a class="ig-badge" href="${IG}" target="_blank"><div class="av"><i>G·V</i></div><div><b>@${BIZ.instagram}</b><br><small>890 seguidoras en Instagram</small></div></a>
+      <a class="tt-badge" href="${TT}" target="_blank">${ICO.tt}<div><b>@${BIZ.tiktok}</b><br><small>Mira mis videos</small></div></a>
+    </div>
+  </div></header>
+
+  <div class="marquee"><div>${mq+mq}</div></div>
+
+  <section id="servicios" class="alt"><div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Menú de servicios</span><h2>Belleza en <span class="script">cada</span> detalle</h2><p>Escoge tu servicio y reserva en segundos. Te confirmamos disponibilidad y valor por mensaje.</p></div>
+    <div class="services">${SVC.map((s,k)=>`<div class="svc reveal"><span class="num">0${k+1}</span><div class="ic">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p><div class="row"><b>Valor a consultar</b><button type="button" data-s="${s[1]}">Reservar →</button></div></div>`).join("")}</div>
+  </div></section>
+
+  <section id="coleccion"><div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Colección de temporada</span><h2>¿Cuál es <span class="script">tu</span> estilo?</h2><p>Los diseños más pedidos del momento. Toca el que te enamore y pídelo directo.</p></div>
+    <div class="collection">${COL.map(c=>`<a class="sw ${c[0]} reveal" target="_blank" href="${contacto("Hola 💅 me encanta el diseño "+c[1]+", ¿me das información?")}"><small>${c[2]}</small><span>${c[1]}</span></a>`).join("")}</div>
+  </div></section>
+
+  <section id="galeria"><div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Galería real · Instagram</span><h2>Mis <span class="script">trabajos</span></h2><p>Diseños reales hechos a mis clientas, directo desde <a href="${IG}" target="_blank" style="color:var(--accent);font-weight:600">@${BIZ.instagram}</a>. Desliza para ver más →</p></div>
+  </div>
+    <div class="rail">${IG_POSTS.map(p=>`<div class="igtile"><iframe loading="lazy" src="https://www.instagram.com/${p}/embed/" scrolling="no" allowtransparency="true" title="Diseño de ${BIZ.nombre}"></iframe></div>`).join("")}<a class="railmore" href="${IG}" target="_blank">${ICO.ig}<b>Ver las +280 publicaciones</b><small>@${BIZ.instagram}</small></a></div>
+  </section>
+
+  <section id="videos" class="alt"><div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Videos · TikTok & Reels</span><h2>Míralo <span class="script">en</span> movimiento</h2><p>Procesos, técnicas y resultados finales. Dale play ▶</p></div>
+  </div>
+    <div class="rail">${TT_VIDS.map(v=>`<div class="vtile"><iframe loading="lazy" src="https://www.tiktok.com/player/v1/${v}?music_info=0&description=0&rel=0&controls=1&progress_bar=1&play_button=1&volume_control=1&fullscreen_button=1" allow="encrypted-media; fullscreen; picture-in-picture" allowfullscreen title="Video TikTok ${BIZ.nombre}"></iframe></div>`).join("")}${IG_REELS.map(p=>`<div class="vtile ig"><iframe loading="lazy" src="https://www.instagram.com/${p}/embed/" scrolling="no" allowtransparency="true" allowfullscreen title="Reel ${BIZ.nombre}"></iframe></div>`).join("")}<a class="railmore" href="${TT}" target="_blank">${ICO.tt}<b>Más videos en TikTok</b><small>@${BIZ.tiktok}</small></a></div>
+    <div class="wrap" style="margin-top:50px">
+      <div class="side-cards" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+        <a class="scard s-ig reveal" href="${IG}" target="_blank">${ICO.ig}<div><b>@${BIZ.instagram}</b><small>Fotos, diseños y antes/después</small></div></a>
+        <a class="scard s-tt reveal" href="${TT}" target="_blank">${ICO.tt}<div><b>@${BIZ.tiktok}</b><small>Procesos y diseños en video</small></div></a>
+        <a class="scard s-fb reveal" href="${BIZ.facebook}" target="_blank">${ICO.fb}<div><b>Facebook</b><small>Síguenos y comparte con tus amigas</small></div></a>
+        <a class="scard s-wa reveal" href="${reservar}" target="_blank">${ICO.wa}<div><b>WhatsApp ${BIZ.telefono}</b><small>Agenda tu cita en minutos</small></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="facebook" class="alt"><div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Facebook</span><h2>Novedades <span class="script">en</span> Facebook</h2><p>Mis publicaciones y videos más recientes. Síguenos para no perderte nada.</p></div>
+    <div class="fbbox reveal"><iframe loading="lazy" src="https://www.facebook.com/plugins/page.php?href=${encodeURIComponent(BIZ.facebook)}&tabs=timeline&width=500&height=640&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true" allow="encrypted-media; picture-in-picture; web-share" title="Facebook Glam Nails Valen"></iframe></div>
+  </div></section>
+
+  <section id="sobre"><div class="wrap about">
+    <div class="reveal about-card"><span class="script" style="font-size:3.4rem">Valentina</span><small>Fundadora · Manicurista & Nail Artist</small>
+      <div class="astats"><div><b class="metal">10+</b><span>Años de experiencia</span></div><div><b class="metal">280+</b><span>Diseños publicados</span></div><div><b class="metal">100%</b><span>Bioseguridad</span></div></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Conóceme</span>
+      <h2 style="font-size:clamp(2.1rem,4.4vw,3.2rem);margin:14px 0 18px">Amor por cada <span class="script">detalle</span></h2>
+      <p style="color:var(--muted);margin-bottom:14px">Soy Valentina, manicurista especialista en nail art. Desde hace más de 10 años me dedico a realzar la belleza de cada clienta con diseños personalizados, técnica y mucha paciencia.</p>
+      <p style="color:var(--muted);margin-bottom:26px">Trabajo con acrílico, soft gel, rubber gel, polygel, press on y semipermanente, siempre con herramientas desinfectadas y protocolos de bioseguridad. Para mí es un placer darle gusto a mis clientas y recrear todos sus diseños. 💜</p>
+      <a class="btn" href="${reservar}" target="_blank">${ICO.wa} Escríbeme</a>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">La experiencia</span><h2>¿Por qué <span class="script">Glam</span>?</h2></div>
+    <div class="why">
+      <div class="reveal"><b class="metal">01</b><h3>Higiene impecable</h3><p>Herramientas esterilizadas y material desechable en cada servicio.</p></div>
+      <div class="reveal"><b class="metal">02</b><h3>Productos de alta gama</h3><p>Geles y acrílicos de calidad profesional para uñas sanas y duraderas.</p></div>
+      <div class="reveal"><b class="metal">03</b><h3>Diseño de autor</h3><p>Escuchamos tu idea y la convertimos en un set único, solo para ti.</p></div>
+      <div class="reveal"><b class="metal">04</b><h3>Tu tiempo vale</h3><p>Atención con cita, puntual y sin esperas.</p></div>
+    </div>
+  </div></section>
+
+  <section id="faq" class="alt"><div class="wrap duo">
+    <div class="reveal">
+      <div class="gift">
+        <div><small>Gift card</small><br><span class="script">Regala</span><h3>un momento Glam</h3></div>
+        <div style="display:flex;justify-content:space-between;align-items:end"><small>Glam Nails Valen</small><small>G·V</small></div>
+      </div>
+      <div class="gift-text"><span class="eyebrow">Tarjeta de regalo</span><p>El detalle perfecto para cumpleaños, aniversarios o Navidad: regala un servicio de uñas a quien más quieres.</p><a class="btn" target="_blank" href="${contacto("Hola 💅 quiero comprar una tarjeta de regalo")}">Quiero regalar</a></div>
+    </div>
+    <div class="faq reveal"><span class="eyebrow">Preguntas frecuentes</span><h2 style="font-size:clamp(2rem,4vw,2.8rem);margin:14px 0 10px">Todo lo que debes saber</h2>
+      ${FAQ.map((f,k)=>`<details ${k===0?"open":""}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("")}
+    </div>
+  </div></section>
+
+  <section id="reservar"><div class="wrap">
+    <div class="book reveal">
+      <div>
+        <span class="eyebrow">Reserva online</span>
+        <h2>Agenda tu cita en <span class="script">1</span> minuto</h2>
+        <p>Llena el formulario y te llevamos directo a nuestro chat con tu reserva lista para confirmar.</p>
+        <div class="hours"><div><span>📍 Dirección</span><b style="text-align:right">Calle 21A # 27A-45<br>B. San José, Armenia</b></div><div><span>📱 WhatsApp</span><b>${BIZ.telefono}</b></div><div><span>✉️ Correo</span><b style="font-size:.8rem">${BIZ.email}</b></div><div><span>🗓️ Atención</span><b>Con cita previa</b></div></div>
+        <iframe class="map" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent("Calle 21A #27A-45, San José, Armenia, Quindío, Colombia")}&z=16&output=embed" title="Ubicación"></iframe>
+        <a class="btn ghost" style="margin-top:14px" target="_blank" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Calle 21A #27A-45, San José, Armenia, Quindío, Colombia")}">📍 Cómo llegar</a>
+      </div>
+      <form onsubmit="reservarForm(event)">
+        <label>Tu nombre<input id="fn" required placeholder="Tu nombre"></label>
+        <label>Servicio<select id="fs">${SVC.map(s=>`<option>${s[1]}</option>`).join("")}</select></label>
+        <div class="two"><label>Fecha<input id="fd" type="date" required></label><label>Hora<input id="fh" type="time" required></label></div>
+        <label>Idea de diseño (opcional)<textarea id="fi" rows="3" placeholder="Color, forma, largo…"></textarea></label>
+        <button class="btn" type="submit">Confirmar reserva</button>
+      </form>
+    </div>
+  </div></section>
+
+  <footer><div class="wrap">
+    <div class="big">Glam Nails <span class="script">Valen</span></div>
+    <div class="soc"><a href="${IG}" target="_blank" aria-label="Instagram">${ICO.ig}</a><a href="${TT}" target="_blank" aria-label="TikTok">${ICO.tt}</a><a href="${BIZ.facebook}" target="_blank" aria-label="Facebook">${ICO.fb}</a>${BIZ.whatsapp?`<a href="${reservar}" target="_blank" aria-label="WhatsApp">${ICO.wa}</a>`:""}</div>
+    <p>${BIZ.direccion} · WhatsApp ${BIZ.telefono}</p>
+    <p style="margin-top:8px">© ${new Date().getFullYear()} ${BIZ.nombre}</p>
+  </div></footer>`;
+
+  document.querySelectorAll(".svc button").forEach(b=>b.onclick=()=>window.open(contacto("Hola Valen 💅 quiero reservar: "+b.dataset.s),"_blank"));
+  observe();sparkle(t.sp);
+}
+
+let raf;
+function sparkle(color){
+  cancelAnimationFrame(raf);
+  const c=document.getElementById("sparkle");if(!c)return;
+  const x=c.getContext("2d");
+  const fit=()=>{c.width=c.offsetWidth*devicePixelRatio;c.height=c.offsetHeight*devicePixelRatio};fit();
+  const P=Array.from({length:45},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.8+.4,s:Math.random()*.0006+.0002,p:Math.random()*6.28}));
+  (function loop(){
+    x.clearRect(0,0,c.width,c.height);
+    P.forEach(p=>{p.y-=p.s;p.p+=.03;if(p.y<0)p.y=1;
+      const a=(Math.sin(p.p)+1)/2,X=p.x*c.width,Y=p.y*c.height,R=p.r*devicePixelRatio*(1+a);
+      x.globalAlpha=a*.85;x.fillStyle=color;x.beginPath();
+      x.moveTo(X,Y-R*3);x.quadraticCurveTo(X,Y,X+R*3,Y);x.quadraticCurveTo(X,Y,X,Y+R*3);x.quadraticCurveTo(X,Y,X-R*3,Y);x.quadraticCurveTo(X,Y,X,Y-R*3);x.fill();});
+    raf=requestAnimationFrame(loop);
+  })();
+}
+
+function reservarForm(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value;
+  const msg=`Hola ${BIZ.nombre} 💅\nQuiero reservar una cita:\n• Nombre: ${v("fn")}\n• Servicio: ${v("fs")}\n• Fecha: ${v("fd")}\n• Hora: ${v("fh")}`+(v("fi")?`\n• Idea: ${v("fi")}`:"");
+  if(!BIZ.whatsapp){try{navigator.clipboard.writeText(msg)}catch(_){}}
+  window.open(contacto(msg),"_blank");
+}
+
+function observe(){
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}}),{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+}
+
+render(0);
+window.addEventListener("load",()=>setTimeout(()=>document.getElementById("loader").classList.add("out"),900));
+setTimeout(()=>document.getElementById("loader").classList.add("out"),3500);
+</script>
+</body>
+</html>
